@@ -25,6 +25,7 @@ Please make the pull request to update the list of credits alphabetically.
 | Alfred Farrugia  |                  | [Enable Security](https://www.enablesecurity.com/)     | 2026  | Security      | Security analysis |
 | Berkan Sal       | Uhudsavasindankacanokcu2 | [berkansal.com](https://berkansal.com)                 | 2026  | Security      | Security analysis |
 | Chris Anley      | chris-anley      | [NCC Group](https://nccgroup.com)                      | 2026  | Security      | Security analysis |
+| Christopher Heuer |                 |                                                        | 2026 | Security | Vulnerability research |
 | Copperfault      | Copperfault-Admin | Copperfault LLC                                       | 2026  | Security      | Security analysis |
 | Finlay Moss      | fm0ss            |                                                        | 2026  | Security      | Security analysis |
 | Haruto Kimura    | HarutoKimura     | Stella                                                 | 2026  | Security      | Code analysis     |
@@ -42,7 +43,7 @@ Please make the pull request to update the list of credits alphabetically.
 | Tristan Madani   | TristanInSec     | [Talence Security](https://talencesecurity.com)        | 2026  | Security      | Security analysis |
 | Wei              |                  | [Xidian University](https://www.xidian.edu.cn/)        | 2026  | Security      | Security analysis |
 | Yuanhao Li       |    hackeryounow  | [Northwestern Polytechnical University](https://www.nwpu.edu.cn/)  | 2026  | Security   | Security analysis |
-| Christopher Heuer |                 |                                                        | 2026 | Security | Vulnerability research |
+
 ## Contact
 
 For questions, use the `sr-dev [at] lists.kamailio.org` mailing list.
