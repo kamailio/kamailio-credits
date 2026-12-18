@@ -32,6 +32,7 @@ Please make the pull request to update the list of credits alphabetically.
 | Haruto Kimura    | HarutoKimura     | Stella                                                 | 2026  | Security      | Code analysis     |
 | Hsiu-Chi Tsai    | thc1006          | [National Yang Ming Chiao Tung University](https://www.nycu.edu.tw/nycu/en/index) | 2026  | Security      | Security analysis |
 | Hu Xinyao         | ZwCrazyThursday  |                                                        | 2026  | Security      | Security analysis |
+| Jialei Yang      | yangjlwork       | [Xidian University NDS-ALab](https://www.xidian.edu.cn/) | 2026  | Security      | Code and security analysis |
 | Kaixuan Li       | MarkLee131       | [Nanyang Technological University](https://www.ntu.edu.sg/) | 2026  | Security      | Code analysis     |
 | kta1kri          | kta1kri          |                                                        | 2026  | Security      | Security analysis |
 | LH-GWAN          | LH-GWAN          |                                                        | 2026  | Security      | Security analysis |
@@ -44,7 +45,6 @@ Please make the pull request to update the list of credits alphabetically.
 | Snir Aviv        | Sn1r             | [Cato Networks](https://www.catonetworks.com/)         | 2026 | Security       | Vulnerability research |
 | Tristan Madani   | TristanInSec     | [Talence Security](https://talencesecurity.com)        | 2026  | Security      | Security analysis |
 | Wei              |                  | [Xidian University](https://www.xidian.edu.cn/)        | 2026  | Security      | Security analysis |
-| yangjialei       | yangjlwork       | [Xidian University NDS-ALab](https://www.xidian.edu.cn/) | 2026  | Security      | Code and security analysis |
 | Yuanhao Li       |    hackeryounow  | [Northwestern Polytechnical University](https://www.nwpu.edu.cn/)  | 2026  | Security   | Security analysis |
 
 ## Contact
