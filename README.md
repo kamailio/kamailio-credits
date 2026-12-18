@@ -44,7 +44,7 @@ Please make the pull request to update the list of credits alphabetically.
 | Snir Aviv        | Sn1r             | [Cato Networks](https://www.catonetworks.com/)         | 2026 | Security       | Vulnerability research |
 | Tristan Madani   | TristanInSec     | [Talence Security](https://talencesecurity.com)        | 2026  | Security      | Security analysis |
 | Wei              |                  | [Xidian University](https://www.xidian.edu.cn/)        | 2026  | Security      | Security analysis |
-| Xidian University NDS-ALab | yangjlwork | [Xidian University](https://www.xidian.edu.cn/)  | 2026  | Security      | Code and security analysis |
+| yangjialei       | yangjlwork       | [Xidian University NDS-ALab](https://www.xidian.edu.cn/) | 2026  | Security      | Code and security analysis |
 | Yuanhao Li       |    hackeryounow  | [Northwestern Polytechnical University](https://www.nwpu.edu.cn/)  | 2026  | Security   | Security analysis |
 
 ## Contact
