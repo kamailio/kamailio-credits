@@ -24,6 +24,7 @@ Please make the pull request to update the list of credits alphabetically.
 | Adam Bedard      | CaffinatedSquirrel-OG |                                                   | 2026  | Security      | Security analysis |
 | Adam Palmer      | adam-palmer1     | [CWA Security](https://cwasec.com)                     | 2026  | Security      | Security analysis |
 | Alfred Farrugia  |                  | [Enable Security](https://www.enablesecurity.com/)     | 2026  | Security      | Security analysis |
+| Aviral Srivastava | Aviral2642       | [aviralsrivastava.tech](https://aviralsrivastava.tech) | 2026  | Security      | Security research and code analysis |
 | Berkan Sal       | Uhudsavasindankacanokcu2 | [berkansal.com](https://berkansal.com)                 | 2026  | Security      | Security analysis |
 | Chris Anley      | chris-anley      | [NCC Group](https://nccgroup.com)                      | 2026  | Security      | Security analysis |
 | Christopher Heuer |                 |                                                        | 2026 | Security | Vulnerability research |
