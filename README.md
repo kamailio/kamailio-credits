@@ -39,6 +39,7 @@ Please make the pull request to update the list of credits alphabetically.
 | Kaixuan Li       | MarkLee131       | [Nanyang Technological University](https://www.ntu.edu.sg/) | 2026  | Security      | Code analysis     |
 | kta1kri          | kta1kri          |                                                        | 2026  | Security      | Security analysis |
 | LH-GWAN          | LH-GWAN          |                                                        | 2026  | Security      | Security analysis |
+| Li Pi            | lpi              |                                                        | 2026  | Security      | Security analysis |
 | Md. Ifaj Hossan Omi | Ifaj-Hossan-Omi | [Preveia](https://preveia.com)                         | 2026  | Security      | Security analysis |
 | Naveen Kumar Tiwari | naveenkumartiwari |                                                        | 2026  | Security      | Security analysis |
 | Nikolas Null     | n0k0 - N0K0      | [mnemonic](https://www.mnemonic.io/)                   | 2026  | Security      | Security analysis |
