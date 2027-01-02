@@ -38,6 +38,7 @@ Please make the pull request to update the list of credits alphabetically.
 | Jialei Yang      | yangjlwork       | [Xidian University NDS-ALab](https://www.xidian.edu.cn/) | 2026  | Security      | Code and security analysis |
 | Jiaxing Xu       | xingmuse         |                                                        | 2026  | Security      | Security analysis |
 | Kaixuan Li       | MarkLee131       | [Nanyang Technological University](https://www.ntu.edu.sg/) | 2026  | Security      | Code analysis     |
+| Koumei           | koumei7s         |                                                        | 2027  | Security      | Security analysis |
 | kta1kri          | kta1kri          |                                                        | 2026  | Security      | Security analysis |
 | LH-GWAN          | LH-GWAN          |                                                        | 2026  | Security      | Security analysis |
 | Li Pi            | lpi              |                                                        | 2026  | Security      | Security analysis |
